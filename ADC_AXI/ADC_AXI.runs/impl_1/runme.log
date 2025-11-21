@@ -1,0 +1,356 @@
+
+*** Running vivado
+    with args -log ADC_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source ADC_wrapper.tcl -notrace
+
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Wed Nov 12 16:42:41 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source ADC_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:35 ; elapsed = 00:00:27 . Memory (MB): peak = 539.961 ; gain = 246.613
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+add_files: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 660.871 ; gain = 63.121
+Command: link_design -top ADC_wrapper -part xc7z010clg400-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Project 1-5699] Read binary netlist with skipMacroContent - 1
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_axi_smc_0/ADC_axi_smc_0.dcp' for cell 'ADC_i/axi_smc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_processing_system7_0_0/ADC_processing_system7_0_0.dcp' for cell 'ADC_i/processing_system7_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_rst_ps7_0_100M_0/ADC_rst_ps7_0_100M_0.dcp' for cell 'ADC_i/rst_ps7_0_100M'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_xadc_wiz_0_0/ADC_xadc_wiz_0_0.dcp' for cell 'ADC_i/xadc_wiz_0'
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.470 . Memory (MB): peak = 890.922 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_xadc_wiz_0_0/ADC_xadc_wiz_0_0.xdc] for cell 'ADC_i/xadc_wiz_0/U0'
+Finished Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_xadc_wiz_0_0/ADC_xadc_wiz_0_0.xdc] for cell 'ADC_i/xadc_wiz_0/U0'
+Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_processing_system7_0_0/ADC_processing_system7_0_0.xdc] for cell 'ADC_i/processing_system7_0/inst'
+Finished Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_processing_system7_0_0/ADC_processing_system7_0_0.xdc] for cell 'ADC_i/processing_system7_0/inst'
+Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_axi_smc_0/bd_0/ip/ip_1/bd_61e3_psr_aclk_0_board.xdc] for cell 'ADC_i/axi_smc/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_axi_smc_0/bd_0/ip/ip_1/bd_61e3_psr_aclk_0_board.xdc] for cell 'ADC_i/axi_smc/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_axi_smc_0/smartconnect.xdc] for cell 'ADC_i/axi_smc/inst'
+Finished Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_axi_smc_0/smartconnect.xdc] for cell 'ADC_i/axi_smc/inst'
+Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_rst_ps7_0_100M_0/ADC_rst_ps7_0_100M_0_board.xdc] for cell 'ADC_i/rst_ps7_0_100M/U0'
+Finished Parsing XDC File [c:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.gen/sources_1/bd/ADC/ip/ADC_rst_ps7_0_100M_0/ADC_rst_ps7_0_100M_0_board.xdc] for cell 'ADC_i/rst_ps7_0_100M/U0'
+Parsing XDC File [C:/Users/BGPS/Desktop/Tesis/Tutoriales/xdc - zybo/Zybo-Master.xdc]
+CRITICAL WARNING: [Vivado 12-1411] Cannot set LOC property of ports, Could not legally place instance 
+vauxn14_0_IBUF_inst
+ at N15 (IOB_X0Y58) since it belongs to a shape containing instance 
+ ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST. The shape requires relative placement between 
+ vauxn14_0_IBUF_inst and 
+ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST
+ that can not be honoured because it would result in an invalid location for 
+ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST. [C:/Users/BGPS/Desktop/Tesis/Tutoriales/xdc - zybo/Zybo-Master.xdc:70]
+CRITICAL WARNING: [Vivado 12-1411] Cannot set LOC property of ports, Could not legally place instance 
+vauxn7_0_IBUF_inst
+ at L14 (IOB_X0Y56) since it belongs to a shape containing instance 
+ ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST. The shape requires relative placement between 
+ vauxn7_0_IBUF_inst and 
+ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST
+ that can not be honoured because it would result in an invalid location for 
+ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST. [C:/Users/BGPS/Desktop/Tesis/Tutoriales/xdc - zybo/Zybo-Master.xdc:71]
+CRITICAL WARNING: [Vivado 12-1411] Cannot set LOC property of ports, Could not legally place instance 
+vauxn15_0_IBUF_inst
+ at K16 (IOB_X0Y52) since it belongs to a shape containing instance 
+ ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST. The shape requires relative placement between 
+ vauxn15_0_IBUF_inst and 
+ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST
+ that can not be honoured because it would result in an invalid location for 
+ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST. [C:/Users/BGPS/Desktop/Tesis/Tutoriales/xdc - zybo/Zybo-Master.xdc:72]
+CRITICAL WARNING: [Vivado 12-1411] Cannot set LOC property of ports, Could not legally place instance 
+vauxn6_0_IBUF_inst
+ at K14 (IOB_X0Y60) since it belongs to a shape containing instance 
+ ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST. The shape requires relative placement between 
+ vauxn6_0_IBUF_inst and 
+ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST
+ that can not be honoured because it would result in an invalid location for 
+ADC_i/xadc_wiz_0/U0/AXI_XADC_CORE_I/XADC_INST. [C:/Users/BGPS/Desktop/Tesis/Tutoriales/xdc - zybo/Zybo-Master.xdc:73]
+Finished Parsing XDC File [C:/Users/BGPS/Desktop/Tesis/Tutoriales/xdc - zybo/Zybo-Master.xdc]
+INFO: [Project 1-1714] 18 XPM XDC files have been applied to the design.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1596.039 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+16 Infos, 0 Warnings, 4 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 1596.039 ; gain = 935.168
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z010'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 1596.039 ; gain = 0.000
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 2551b4cb8
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.475 . Memory (MB): peak = 1596.039 ; gain = 0.000
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 2551b4cb8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.033 . Memory (MB): peak = 2008.086 ; gain = 0.000
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 2551b4cb8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.049 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Phase 1 Initialization | Checksum: 2551b4cb8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.061 . Memory (MB): peak = 2008.086 ; gain = 0.000
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Timer Update
+Phase 2.1 Timer Update | Checksum: 2551b4cb8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.216 . Memory (MB): peak = 2008.086 ; gain = 0.000
+
+Phase 2.2 Timing Data Collection
+Phase 2.2 Timing Data Collection | Checksum: 2551b4cb8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.254 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Phase 2 Timer Update And Timing Data Collection | Checksum: 2551b4cb8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.262 . Memory (MB): peak = 2008.086 ; gain = 0.000
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-138] Pushed 10 inverter(s) to 36 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 229c8e529
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.824 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Retarget | Checksum: 229c8e529
+INFO: [Opt 31-389] Phase Retarget created 7 cells and removed 42 cells
+INFO: [Opt 31-1021] In phase Retarget, 20 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 2 inverter(s) to 2 load pin(s).
+Phase 4 Constant propagation | Checksum: 1d2ce49d0
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Constant propagation | Checksum: 1d2ce49d0
+INFO: [Opt 31-389] Phase Constant propagation created 51 cells and removed 134 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 20 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2008.086 ; gain = 0.000
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Phase 5 Sweep | Checksum: 203f9bc30
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Sweep | Checksum: 203f9bc30
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 114 cells
+INFO: [Opt 31-1021] In phase Sweep, 25 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 203f9bc30
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2008.086 ; gain = 0.000
+BUFG optimization | Checksum: 203f9bc30
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 203f9bc30
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Shift Register Optimization | Checksum: 203f9bc30
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 24d393b2d
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Post Processing Netlist | Checksum: 24d393b2d
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+INFO: [Opt 31-1021] In phase Post Processing Netlist, 20 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 1a042aed3
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 2008.086 ; gain = 0.000
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.092 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 1a042aed3
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Phase 9 Finalization | Checksum: 1a042aed3
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               7  |              42  |                                             20  |
+|  Constant propagation         |              51  |             134  |                                             20  |
+|  Sweep                        |               0  |             114  |                                             25  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                             20  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 1a042aed3
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2008.086 ; gain = 0.000
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: 1a042aed3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.059 . Memory (MB): peak = 2008.086 ; gain = 0.000
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 1a042aed3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 2008.086 ; gain = 0.000
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Ending Netlist Obfuscation Task | Checksum: 1a042aed3
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 2008.086 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+41 Infos, 0 Warnings, 4 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 2008.086 ; gain = 412.047
+INFO: [Vivado 12-24828] Executing command : report_drc -file ADC_wrapper_drc_opted.rpt -pb ADC_wrapper_drc_opted.pb -rpx ADC_wrapper_drc_opted.rpx
+Command: report_drc -file ADC_wrapper_drc_opted.rpt -pb ADC_wrapper_drc_opted.pb -rpx ADC_wrapper_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.runs/impl_1/ADC_wrapper_drc_opted.rpt.
+report_drc completed successfully
+report_drc: Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2008.086 ; gain = 0.000
+generate_parallel_reports: Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2008.086 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.039 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.102 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.154 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.118 . Memory (MB): peak = 2008.086 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.456 . Memory (MB): peak = 2008.086 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/BGPS/Tutoriales_Zybo/ADC_AXI/ADC_AXI.runs/impl_1/ADC_wrapper_opt.dcp' has been generated.
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-83] Releasing license: Implementation
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+ERROR: [DRC BIVC-1] Bank IO standard Vcc: Conflicting Vcc voltages in bank 35. For example, the following two ports in this bank have conflicting VCCOs:  
+vauxp14_0 (LVCMOS18, requiring VCCO=1.800) and vauxn14_0 (LVCMOS33, requiring VCCO=3.300)
+INFO: [Vivado_Tcl 4-198] DRC finished with 1 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+ERROR: [Vivado_Tcl 4-23] Error(s) found during DRC. Placer not run.
+55 Infos, 0 Warnings, 4 Critical Warnings and 2 Errors encountered.
+place_design failed
+place_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:10 . Memory (MB): peak = 2008.086 ; gain = 0.000
+ERROR: [Common 17-39] 'place_design' failed due to earlier errors.
+
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 12 16:45:12 2025...
+
+*** Running vivado
+    with args -log ADC_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source ADC_wrapper.tcl -notrace
+
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Wed Nov 12 17:00:56 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source ADC_wrapper.tcl -notrace
+Command: open_checkpoint ADC_wrapper_opt.dcp
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.534 . Memory (MB): peak = 765.812 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 879.848 ; gain = 0.363
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1398.004 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.034 . Memory (MB): peak = 1398.004 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.220 . Memory (MB): peak = 1398.004 ; gain = 0.000
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1398.004 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 1398.004 ; gain = 0.000
+Read Physdb Files: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.299 . Memory (MB): peak = 1398.004 ; gain = 0.000
+Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.432 . Memory (MB): peak = 1398.004 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1398.004 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2025.1 (64-bit) build 6140274
+open_checkpoint: Time (s): cpu = 00:01:02 ; elapsed = 00:00:54 . Memory (MB): peak = 1398.004 ; gain = 1105.609
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-83] Releasing license: Implementation
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+ERROR: [DRC BIVC-1] Bank IO standard Vcc: Conflicting Vcc voltages in bank 35. For example, the following two ports in this bank have conflicting VCCOs:  
+vauxp14_0 (LVCMOS18, requiring VCCO=1.800) and vauxn14_0 (LVCMOS33, requiring VCCO=3.300)
+INFO: [Vivado_Tcl 4-198] DRC finished with 1 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+ERROR: [Vivado_Tcl 4-23] Error(s) found during DRC. Placer not run.
+20 Infos, 0 Warnings, 0 Critical Warnings and 2 Errors encountered.
+place_design failed
+place_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 1439.320 ; gain = 41.316
+ERROR: [Common 17-39] 'place_design' failed due to earlier errors.
+
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 12 17:02:04 2025...

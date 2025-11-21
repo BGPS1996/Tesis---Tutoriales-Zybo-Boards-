@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Nov 17 17:12:14 2025
+# Process ID         : 7712
+# Current directory  : C:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.runs/customAXI_xadc_wiz_0_0_synth_1
+# Command line       : vivado.exe -log customAXI_xadc_wiz_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source customAXI_xadc_wiz_0_0.tcl
+# Log file           : C:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.runs/customAXI_xadc_wiz_0_0_synth_1/customAXI_xadc_wiz_0_0.vds
+# Journal file       : C:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.runs/customAXI_xadc_wiz_0_0_synth_1\vivado.jou
+# Running On         : DESKTOP-AD77AUU
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19044
+# Processor Detail   : Intel(R) Core(TM) i3-5005U CPU @ 2.00GHz
+# CPU Frequency      : 1995 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 12804 MB
+# Swap memory        : 3766 MB
+# Total Virtual      : 16570 MB
+# Available Virtual  : 4762 MB
+#-----------------------------------------------------------
+source customAXI_xadc_wiz_0_0.tcl -notrace

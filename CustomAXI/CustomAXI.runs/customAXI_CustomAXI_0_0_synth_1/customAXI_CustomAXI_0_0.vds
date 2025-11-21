@@ -1,0 +1,279 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Nov 17 17:07:08 2025
+# Process ID         : 9572
+# Current directory  : C:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.runs/customAXI_CustomAXI_0_0_synth_1
+# Command line       : vivado.exe -log customAXI_CustomAXI_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source customAXI_CustomAXI_0_0.tcl
+# Log file           : C:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.runs/customAXI_CustomAXI_0_0_synth_1/customAXI_CustomAXI_0_0.vds
+# Journal file       : C:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.runs/customAXI_CustomAXI_0_0_synth_1\vivado.jou
+# Running On         : DESKTOP-AD77AUU
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19044
+# Processor Detail   : Intel(R) Core(TM) i3-5005U CPU @ 2.00GHz
+# CPU Frequency      : 1995 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 12804 MB
+# Swap memory        : 1946 MB
+# Total Virtual      : 14750 MB
+# Available Virtual  : 4268 MB
+#-----------------------------------------------------------
+source customAXI_CustomAXI_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:41 ; elapsed = 00:01:02 . Memory (MB): peak = 538.953 ; gain = 246.395
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/BGPS/Tutoriales_Zybo/ip_repo/CustomAXI_2_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+Command: synth_design -top customAXI_CustomAXI_0_0 -part xc7z010clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9516
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:23 ; elapsed = 00:00:38 . Memory (MB): peak = 1251.211 ; gain = 492.207
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'customAXI_CustomAXI_0_0' [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ip/customAXI_CustomAXI_0_0/synth/customAXI_CustomAXI_0_0.vhd:84]
+	Parameter C_S00_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S00_AXI_ADDR_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'CustomAXI' declared at 'c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ipshared/7c6a/hdl/CustomAXI.vhd:5' bound to instance 'U0' of component 'CustomAXI' [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ip/customAXI_CustomAXI_0_0/synth/customAXI_CustomAXI_0_0.vhd:156]
+INFO: [Synth 8-638] synthesizing module 'CustomAXI' [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ipshared/7c6a/hdl/CustomAXI.vhd:50]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'CustomAXI_slave_lite_v2_0_S00_AXI' declared at 'c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ipshared/7c6a/hdl/CustomAXI_slave_lite_v2_0_S00_AXI.vhd:5' bound to instance 'CustomAXI_slave_lite_v2_0_S00_AXI_inst' of component 'CustomAXI_slave_lite_v2_0_S00_AXI' [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ipshared/7c6a/hdl/CustomAXI.vhd:88]
+INFO: [Synth 8-638] synthesizing module 'CustomAXI_slave_lite_v2_0_S00_AXI' [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ipshared/7c6a/hdl/CustomAXI_slave_lite_v2_0_S00_AXI.vhd:87]
+INFO: [Synth 8-226] default block is never used [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ipshared/7c6a/hdl/CustomAXI_slave_lite_v2_0_S00_AXI.vhd:221]
+INFO: [Synth 8-256] done synthesizing module 'CustomAXI_slave_lite_v2_0_S00_AXI' (0#1) [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ipshared/7c6a/hdl/CustomAXI_slave_lite_v2_0_S00_AXI.vhd:87]
+INFO: [Synth 8-256] done synthesizing module 'CustomAXI' (0#1) [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ipshared/7c6a/hdl/CustomAXI.vhd:50]
+INFO: [Synth 8-256] done synthesizing module 'customAXI_CustomAXI_0_0' (0#1) [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ip/customAXI_CustomAXI_0_0/synth/customAXI_CustomAXI_0_0.vhd:84]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg1_reg was removed.  [c:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.gen/sources_1/bd/customAXI/ipshared/7c6a/hdl/CustomAXI_slave_lite_v2_0_S00_AXI.vhd:216]
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module CustomAXI_slave_lite_v2_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module CustomAXI_slave_lite_v2_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module CustomAXI_slave_lite_v2_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module CustomAXI_slave_lite_v2_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module CustomAXI_slave_lite_v2_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module CustomAXI_slave_lite_v2_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:30 ; elapsed = 00:01:09 . Memory (MB): peak = 1365.836 ; gain = 606.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:31 ; elapsed = 00:01:09 . Memory (MB): peak = 1365.836 ; gain = 606.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:31 ; elapsed = 00:01:09 . Memory (MB): peak = 1365.836 ; gain = 606.832
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.062 . Memory (MB): peak = 1365.836 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1465.062 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.274 . Memory (MB): peak = 1465.141 ; gain = 0.078
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:01:01 ; elapsed = 00:01:50 . Memory (MB): peak = 1465.141 ; gain = 706.137
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:01 ; elapsed = 00:01:51 . Memory (MB): peak = 1465.141 ; gain = 706.137
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:01 ; elapsed = 00:01:51 . Memory (MB): peak = 1465.141 ; gain = 706.137
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_write_reg' in module 'CustomAXI_slave_lite_v2_0_S00_AXI'
+INFO: [Synth 8-802] inferred FSM for state register 'state_read_reg' in module 'CustomAXI_slave_lite_v2_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                              001 |                               00
+                   waddr |                              010 |                               10
+                   wdata |                              100 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_write_reg' using encoding 'one-hot' in module 'CustomAXI_slave_lite_v2_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                               00 |                               00
+                   raddr |                               01 |                               10
+                   rdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_read_reg' using encoding 'sequential' in module 'CustomAXI_slave_lite_v2_0_S00_AXI'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:02 ; elapsed = 00:01:53 . Memory (MB): peak = 1465.141 ; gain = 706.137
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 3     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 3     
+	   4 Input   32 Bit        Muxes := 4     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 3     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 2     
+	   3 Input    1 Bit        Muxes := 12    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port s00_axi_awprot[2] in module customAXI_CustomAXI_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[1] in module customAXI_CustomAXI_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[0] in module customAXI_CustomAXI_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[2] in module customAXI_CustomAXI_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[1] in module customAXI_CustomAXI_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[0] in module customAXI_CustomAXI_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:11 ; elapsed = 00:02:03 . Memory (MB): peak = 1465.141 ; gain = 706.137
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:34 ; elapsed = 00:02:29 . Memory (MB): peak = 1570.734 ; gain = 811.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:34 ; elapsed = 00:02:30 . Memory (MB): peak = 1571.145 ; gain = 812.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:34 ; elapsed = 00:02:30 . Memory (MB): peak = 1581.289 ; gain = 822.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:57 ; elapsed = 00:02:58 . Memory (MB): peak = 1815.676 ; gain = 1056.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:57 ; elapsed = 00:02:58 . Memory (MB): peak = 1815.676 ; gain = 1056.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:58 ; elapsed = 00:02:58 . Memory (MB): peak = 1815.676 ; gain = 1056.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:58 ; elapsed = 00:02:58 . Memory (MB): peak = 1815.676 ; gain = 1056.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:58 ; elapsed = 00:02:58 . Memory (MB): peak = 1815.676 ; gain = 1056.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:58 ; elapsed = 00:02:58 . Memory (MB): peak = 1815.676 ; gain = 1056.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT1 |     1|
+|2     |LUT2 |     2|
+|3     |LUT3 |     2|
+|4     |LUT5 |    29|
+|5     |LUT6 |    29|
+|6     |FDRE |   109|
+|7     |FDSE |     1|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:58 ; elapsed = 00:02:58 . Memory (MB): peak = 1815.676 ; gain = 1056.672
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:21 ; elapsed = 00:02:45 . Memory (MB): peak = 1815.676 ; gain = 957.367
+Synthesis Optimization Complete : Time (s): cpu = 00:01:58 ; elapsed = 00:03:00 . Memory (MB): peak = 1815.676 ; gain = 1056.672
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 1824.824 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1828.492 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 3646c712
+INFO: [Common 17-83] Releasing license: Synthesis
+29 Infos, 14 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:12 ; elapsed = 00:03:22 . Memory (MB): peak = 1828.492 ; gain = 1272.574
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1828.492 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.runs/customAXI_CustomAXI_0_0_synth_1/customAXI_CustomAXI_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP customAXI_CustomAXI_0_0, cache-ID = 362a4e9070319e26
+INFO: [Coretcl 2-1174] Renamed 2 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1828.492 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/BGPS/Tutoriales_Zybo/CustomAXI/CustomAXI.runs/customAXI_CustomAXI_0_0_synth_1/customAXI_CustomAXI_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file customAXI_CustomAXI_0_0_utilization_synth.rpt -pb customAXI_CustomAXI_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 17 17:12:07 2025...
